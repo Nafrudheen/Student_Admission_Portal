@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="reg.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <h2>Student Admission Portal</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="signin.html" class="active">Sign Up</a>
+        </nav>
+    </header>
+
+
+    <!-- Main Registration Container -->
+    <div class="register_container">
+
+        <!-- Left Section -->
+     
+<div class="left_section">
+
+    <h1>About Us</h1>
+
+    <h2>Student Admission Portal</h2>
+
+    <p>
+        The Student Admission Portal is designed to
+        make the college admission process simple,
+        transparent and easy for students.
+    </p>
+
+    <div class="about_details">
+
+        <h3>Our Purpose</h3>
+        <p>
+            To help students check their admission
+            eligibility and understand their merit ranking.
+        </p>
+
+        <h3>What We Offer</h3>
+        <ul>
+            <li>Easy Student Registration</li>
+            <li>Admission Eligibility Checking</li>
+            <li>Merit Ranking System</li>
+            <li>Community-Based Category Support</li>
+        </ul>
+
+        <h3>Our Goal</h3>
+        <p>
+            Making the admission journey easier
+            and more accessible for every student.
+        </p>
+
+    </div>
+
+    <h3 class="left_bottom">
+        Your Future Begins Here!
+    </h3>
+
+</div>
+
+
+
+        <!-- Right Section -->
+        <div class="right_section">
+
+            <h1>Student Registration</h1>
+            <p class="subtitle">
+                Enter your details to begin your admission journey.
+            </p>
+
+            <form action="#" method="post">
+
+                <!-- Personal Details -->
+                <div class="form_section">
+
+                    <h3>01. Personal Details</h3>
+
+                    <div class="input_group">
+                        <label>Candidate Name</label>
+                        <input type="text"
+                               name="candidate_name"
+                               placeholder="Enter your full name"
+                               required>
+                    </div>
+
+                    <div class="input_group">
+                        <label>Register Number</label>
+                        <input type="text"
+                               name="register_number"
+                               placeholder="Enter your register number"
+                               required>
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Details -->
+                <div class="form_section">
+
+                    <h3>02. Contact Details</h3>
+
+                    <div class="input_group">
+                        <label>Email Address</label>
+                        <input type="email"
+                               name="email"
+                               placeholder="example@gmail.com"
+                               required>
+                    </div>
+
+                    <div class="input_group">
+                        <label>Phone Number</label>
+                        <input type="tel"
+                               name="phone"
+                               placeholder="Enter your phone number"
+                               required>
+                    </div>
+
+                </div>
+
+
+                <!-- Academic Details -->
+                <div class="form_section">
+
+                    <h3>03. Academic Details</h3>
+
+                    <p class="section_note">
+                        Enter your subject marks (out of 100).
+                    </p>
+
+                    <div class="marks_container">
+
+                        <div class="input_group">
+                            <label>Math Marks</label>
+                            <input type="number"
+                                   name="subject1"
+                                   min="0"
+                                   max="100"
+                                   placeholder="0 - 100"
+                                   required>
+                        </div>
+
+                        <div class="input_group">
+                            <label>Physics Marks</label>
+                            <input type="number"
+                                   name="subject2"
+                                   min="0"
+                                   max="100"
+                                   placeholder="0 - 100"
+                                   required>
+                        </div>
+
+                        <div class="input_group">
+                            <label>Chemistry Marks</label>
+                            <input type="number"
+                                   name="subject3"
+                                   min="0"
+                                   max="100"
+                                   placeholder="0 - 100"
+                                   required>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Community Details -->
+                <div class="form_section">
+
+                    <h3>04. Community Details</h3>
+
+                    <div class="input_group">
+                        <label>Community Category</label>
+
+                        <select name="community" required>
+                            <option value="">Select your category</option>
+                            <option value="OC">OC</option>
+                            <option value="BC">BC</option>
+                            <option value="BCM">BCM</option>
+                            <option value="MBC">MBC</option>
+                            <option value="SC">SC</option>
+                            <option value="SCA">SCA</option>
+                            <option value="ST">ST</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- Buttons -->
+                <div class="button_group">
+
+                    <button type="submit" class="register_btn">
+                        Register Now
+                    </button>
+
+                    <button type="reset" class="reset_btn">
+                        Reset
+                    </button>
+
+                </div>
+
+                <p class="login_text">
+                    Already have an account?
+                    <a href="login.html">Login</a>
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

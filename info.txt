@@ -1,0 +1,27 @@
+CSS property	        Purpose
+margin                  Space outside
+padding             	Space inside
+width       	        Element width
+height	                Element height
+min-height	            Minimum height
+max-width	            Maximum width
+background-color	    Background colour
+color	                Text colour
+font-size	            Text size
+font-weight	            Text thickness
+font-family	            Font style
+border	                Element border
+border-radius	        Rounded corners
+display: flex	        Activates Flexbox
+flex-direction	        Row or column
+justify-content	Aligns  along main axis
+align-items	Aligns      along cross axis
+gap	                    Space between flex/grid items
+overflow	            Controls overflowing content
+object-fit	            Controls image fitting
+box-shadow	            Adds shadow
+transition	            Smooth style changes
+cursor	                Changes mouse cursor
+:hover	                Applies when mouse hovers
+:focus	                Applies when element is focused
+@media	                Responsive design

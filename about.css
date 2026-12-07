@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #EEF3FF;
+    color: #263B68;
+}
+
+
+/* Navigation */
+.navbar {
+    background: #172B59;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+
+.navbar nav a:hover {
+    color: #9DBBFF;
+}
+
+
+/* About Container */
+.about_container {
+    width: 80%;
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 40px 50px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.about_container h1 {
+    text-align: center;
+    color: #24488D;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.intro {
+    text-align: center;
+    line-height: 1.8;
+    color: #65728B;
+    margin-bottom: 30px;
+}
+
+.about_content h2 {
+    color: #315BB5;
+    font-size: 19px;
+    margin: 22px 0 10px;
+}
+
+.about_content p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.about_content ul {
+    padding-left: 25px;
+    line-height: 2;
+    color: #555;
+}
+
+.thankyou {
+    text-align: center;
+    color: #315BB5;
+    margin-top: 30px;
+}
+
+
+/* Footer */
+.footer {
+    background: #172B59;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.footer h2 {
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.contact_details {
+    margin-top: 18px;
+}
+
+.contact_details a {
+    color: #AFC8FF;
+    text-decoration: none;
+}
+
+.contact_details a:hover {
+    text-decoration: underline;
+}
+
+.footer_line {
+    width: 80%;
+    height: 1px;
+    background: #60749E;
+    margin: 22px auto;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+.footer_note {
+    color: #AFC8FF;
+}
+
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        margin: 0 6px;
+        font-size: 13px;
+    }
+
+    .about_container {
+        width: 92%;
+        padding: 25px;
+    }
+
+}
